@@ -1,5 +1,9 @@
 Question number 22: 
 Ans: 
+
+
+
+
 def pingPong(n):
     for i in range(n):
         if i >0:
