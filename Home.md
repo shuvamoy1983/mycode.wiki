@@ -16,7 +16,9 @@ def pingPong(n):
           else:
                 pass
 
-
+Question 23: 
+Ans: 
+cat test.txt |  awk 'BEGIN { FS = " " } ; { print $2 }' | grep -e [5-7]$ | sed -n '1p;$p' 
 
 Question 24: 
 To remove sensative information: 
